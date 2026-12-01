@@ -1,0 +1,22 @@
+{
+  "name": "貝克漢汽車旅館 Beckham Motel",
+  "short_name": "貝克漢 Motel",
+  "description": "桃園市蘆竹區南崁精品汽車旅館，鄰近南崁交流道與桃園國際機場。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8fc",
+  "theme_color": "#3b204d",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "01-home_01.jpg",
+      "sizes": "162x167",
+      "type": "image/jpeg"
+    }
+  ]
+}
